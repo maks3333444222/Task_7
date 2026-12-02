@@ -28,7 +28,6 @@ namespace Practice07
 
         private static void ConfigureConsole()
         {
-            Console.OutputEncoding = Encoding.UTF8;
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("ru-RU");
             Console.WriteLine("ПРАКТИЧЕСКАЯ №7 • ВАРИАНТ 3 • АГРО-ДРОН");
         }
